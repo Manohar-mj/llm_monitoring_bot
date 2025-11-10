@@ -1,0 +1,6 @@
+streamlit
+openai
+snowflake-connector-python
+pandas
+openpyxl
+pyarrow==18.0.0
